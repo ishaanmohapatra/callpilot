@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p1",
+    "name": "Hoboken Dental Care",
+    "phone": "+15555550101",
+    "rating": 4.7,
+    "address": "Hoboken, NJ",
+    "distanceMiles": 1.2
+  },
+  {
+    "id": "p2",
+    "name": "Riverfront Smiles",
+    "phone": "+15555550102",
+    "rating": 4.5,
+    "address": "Jersey City, NJ",
+    "distanceMiles": 2.8
+  },
+  {
+    "id": "p3",
+    "name": "Downtown Family Dentistry",
+    "phone": "+15555550103",
+    "rating": 4.8,
+    "address": "Hoboken, NJ",
+    "distanceMiles": 4.1
+  }
+]
